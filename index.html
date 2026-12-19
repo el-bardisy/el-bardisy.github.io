@@ -4,167 +4,199 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohamed M. El-Bardisy</title>
-<meta name="claude:search" content="A personal executive website for a CEO and general manager, with a career timeline, media interviews and press, expertise, education and contact details. Steel grey and black poster style with a drawn skyline of three regions. Also known as a personal brand site, online CV or executive portfolio.">
+<meta name="claude:search" content="A personal executive website for a CEO and general manager, with a career timeline, television interviews and press scans, expertise, education and contact details. Deep navy and white with a touch of orange and a geometric tile pattern. Also known as a personal brand site, online CV or executive portfolio.">
+<meta name="description" content="Mohamed M. El-Bardisy, MBA. CEO, General Manager and Commercial Director across Egypt, the GCC and the USA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#d5dbe0,#22272c);--ink:light-dark(#111416,#eef1f3);--mute:light-dark(#4a535b,#a9b2ba);--line:light-dark(#b9c2c9,#343b42);--red:#e8251a;--card:light-dark(#ffffff,#1c2024)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--navy:#103a50;--deep:#0b2a3b;--orange:#f09a7b;--org:#d9693f;--teal:#6cc5c8;--bg:#ffffff;--ink:#14212b;--mute:#4f5f6b;--soft:#eef3f6;--line:#d6e0e6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b2a3b;--ink:#eef3f6;--mute:#a9bccb;--soft:#103a50;--line:#24506a;--org:#f09a7b}}
+:root[data-theme=dark]{--bg:#0b2a3b;--ink:#eef3f6;--mute:#a9bccb;--soft:#103a50;--line:#24506a;--org:#f09a7b}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
-h1{font-size:clamp(36px,5.4vw,56px);font-weight:700}
-h2{font-size:clamp(30px,3.6vw,42px);font-weight:600;margin-bottom:28px}
-h3{font-size:19px;font-weight:600}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,5.6vw,60px)}
+h2{font-size:clamp(32px,3.8vw,46px);margin-bottom:12px}
+h3{font-size:18px;font-weight:600;margin:0;line-height:1.3}
 a{color:inherit}
 p{margin:0 0 14px}
-.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-nav{position:sticky;top:0;z-index:5;background:#111416;color:#fff}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:0 max(5vw,16px);min-height:60px;max-width:none}
-nav b{font-family:"Inter Tight";font-size:18px;margin-inline-end:auto;white-space:nowrap}
-nav .links{display:flex;gap:4px;overflow-x:auto}
-nav .links a{flex:none;text-decoration:none;padding:12px 10px;font-size:15px;color:#d5dbe0}
-nav .links a:hover,nav .links a:focus-visible{color:#fff;outline:2px solid var(--red);outline-offset:-6px}
-.hero{background:var(--panel);padding:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:32px;padding:clamp(36px,5vw,72px) max(5vw,16px) 0}
-.hero .role{font-size:clamp(17px,1.8vw,20px);color:var(--mute);margin:18px 0 22px;font-weight:500}
-.hero .ar{font-family:"Inter Tight";font-size:22px;color:var(--mute);margin-top:8px}
-.stats{display:flex;flex-wrap:wrap;gap:28px;margin:8px 0 28px}
-.stats div{border-inline-start:3px solid var(--red);padding-inline-start:12px}
-.stats strong{display:block;font-family:"Inter Tight";font-size:32px;line-height:1.1}
-.stats span{font-size:14px;color:var(--mute)}
-.btns{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(36px,5vw,72px)}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:#111416;color:#fff;text-decoration:none;font-weight:600;border-radius:4px}
-.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
-.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.hero svg{width:100%;height:auto;display:block;align-self:end}
-.lead{font-size:clamp(18px,1.9vw,21px);max-width:62ch}
-.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{background:var(--panel);padding:8px 12px;border-radius:3px;font-size:15px}
-.dark{background:#111416;color:#eef1f3}
-.dark .mute{color:#a9b2ba}
-.tl{display:grid;gap:0}
-.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid #343b42}
-.job .yr{font-family:"Inter Tight";font-weight:600;color:#ff6b61}
-.job .co{color:#a9b2ba;margin:4px 0 10px}
+.nw{white-space:nowrap}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.rule{width:56px;height:3px;background:var(--orange);margin:0 0 28px}
+.sub{color:var(--mute);max-width:62ch;margin-bottom:36px}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;border-bottom:1px solid #1d4a63}
+nav .in{display:flex;align-items:center;gap:20px;padding:0 max(5vw,16px);min-height:62px}
+nav b{font-family:"DM Serif Display",serif;font-weight:400;font-size:21px;margin-inline-end:auto;white-space:nowrap}
+nav b span{color:var(--orange)}
+nav .links{display:flex;gap:2px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:12px 10px;font-size:15px;color:#cfdde6}
+nav .links a:hover,nav .links a:focus-visible{color:#fff;outline:none;box-shadow:inset 0 -2px var(--orange)}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center;padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.hero .ar{font-family:"DM Serif Display",serif;font-size:24px;color:var(--teal);margin-top:10px}
+.hero .role{font-size:clamp(17px,1.8vw,20px);color:#cfdde6;margin:20px 0 30px}
+.stats{display:flex;flex-wrap:wrap;gap:16px 36px;margin-bottom:34px}
+.stats strong{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:40px;line-height:1;color:var(--orange)}
+.stats span{font-size:14px;color:#cfdde6}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--orange);color:var(--deep);text-decoration:none;font-weight:600;border-radius:2px}
+.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.btn:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.art{position:relative;aspect-ratio:1/1;max-width:440px;width:100%;justify-self:end}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.art .ph{position:absolute;left:22%;top:22%;width:56%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid #fff;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.art .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.about{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:56px}
+.lead{font-size:clamp(18px,1.9vw,21px)}
+.side{background:var(--soft);padding:28px;border-top:3px solid var(--navy)}
+.side h3{margin-bottom:10px;color:var(--mute);font-size:15px;font-weight:500}
+.side p{font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips span{border:1px solid var(--line);padding:6px 12px;font-size:15px;background:var(--bg)}
+.career{background:var(--deep);color:#eef3f6}
+.career .sub{color:#a9bccb}
+.geo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-bottom:40px}
+.geo div{background:var(--navy);padding:20px}
+.geo b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:30px;color:#fff}
+.geo span{color:#a9bccb;font-size:15px}
+.geo .bar{height:4px;background:#24506a;margin-top:14px}
+.geo .bar i{display:block;height:100%;background:var(--orange)}
+.job{display:grid;grid-template-columns:170px minmax(0,1fr);gap:28px;padding:26px 0;border-top:1px solid #24506a}
+.job .yr{color:var(--orange);font-weight:600;font-size:15px;padding-top:2px}
+.job .co{color:#a9bccb;margin:4px 0 10px}
 .job ul{margin:0;padding-inline-start:18px}
 .job li{margin-bottom:6px}
-.geo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-bottom:36px}
-.geo div{background:#22272c;padding:16px}
-.geo b{display:block;font-family:"Inter Tight";font-size:26px}
-.geo .bar{height:6px;background:#343b42;margin-top:10px}
-.geo .bar i{display:block;height:100%;background:var(--red)}
-.media{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
-.m{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
-.m .thumb{height:130px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-family:"Inter Tight";font-weight:700;font-size:24px}
-.m .body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.job li::marker{color:var(--teal)}
+.media{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px}
+.m{background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column}
+.m button.thumb{all:unset;cursor:zoom-in;display:block;height:210px;overflow:hidden;background:var(--navy);position:relative}
+.m .thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:transform .4s}
+.m button.thumb:hover img{transform:scale(1.04)}
+.m button.thumb:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
+.m .tile{height:210px;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;position:relative;overflow:hidden}
+.m .tile b{font-family:"DM Serif Display",serif;font-weight:400;font-size:30px;position:relative}
+.m .tile svg{position:absolute;right:-10px;top:-10px;width:150px;height:150px}
+.m .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
 .m .kind{font-size:14px;color:var(--mute)}
-.m a{margin-top:auto;font-weight:600;text-decoration:none;color:var(--red);padding:8px 0}
-.m a:focus-visible{outline:2px solid var(--red)}
-.m .soon{margin-top:auto;font-size:14px;color:var(--mute)}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.grid3 > div{border-top:3px solid var(--ink);padding-top:14px}
-.contact{background:var(--red);color:#fff}
-.contact .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:end;justify-content:space-between}
-.contact a{color:#fff;font-weight:600}
-footer{background:#111416;color:#a9b2ba;font-size:14px;padding:20px max(5vw,16px)}
-@media(max-width:860px){.hero .wrap,.about{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:6px}.geo{grid-template-columns:minmax(0,1fr)}}
+.m .src{font-family:"DM Serif Display",serif;font-size:24px;line-height:1.1}
+.m a{margin-top:auto;padding-top:10px;font-weight:600;text-decoration:none;color:var(--org)}
+.m a:hover{text-decoration:underline}
+.m a:focus-visible{outline:2px solid var(--org)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.skills div{background:var(--bg);padding:26px}
+.skills h3{margin-bottom:8px}
+.skills p{color:var(--mute);margin:0}
+.skills i{display:block;width:22px;height:22px;margin-bottom:14px;background:var(--orange);clip-path:polygon(0 0,100% 0,0 100%)}
+.skills div:nth-child(even) i{background:var(--teal);clip-path:polygon(100% 0,100% 100%,0 100%)}
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.contact dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px;font-size:17px}
+.contact dt{color:#a9bccb}
+.contact dd{margin:0}
+.contact a{color:#fff;text-decoration-color:var(--orange);text-underline-offset:4px}
+footer{background:var(--deep);color:#a9bccb;font-size:14px;padding:22px max(5vw,16px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+dialog{border:0;padding:0;max-width:min(94vw,1000px);background:#000}
+dialog::backdrop{background:rgba(6,22,31,.85)}
+dialog img{display:block;max-width:100%;max-height:86vh;margin:0 auto}
+dialog form{position:absolute;top:8px;right:8px}
+dialog button{min-width:44px;min-height:44px;border:0;background:#fff;color:var(--deep);font:600 15px Inter,sans-serif;padding:0 14px;cursor:pointer}
+dialog p{color:#fff;background:var(--deep);margin:0;padding:12px 16px;font-size:15px}
+@media(max-width:860px){.hero .wrap,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}.art{justify-self:center;max-width:320px}.job{grid-template-columns:minmax(0,1fr);gap:6px}.geo{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>M. El-Bardisy</b><div class="links"><a href="#about">About</a><a href="#career">Career</a><a href="#media">Media</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="in"><b>El-Bardisy<span>.</span></b><div class="links"><a href="#about">About</a><a href="#career">Career</a><a href="#media">Media</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero">
 <div class="wrap">
 <div>
-<h1>Mohamed M. El-Bardisy, MBA</h1>
-<div class="ar" lang="ar" dir="rtl">محمد البرديسي</div>
+<h1>Mohamed M. <span class="nw">El-Bardisy</span>, MBA</h1>
+<div class="ar" lang="ar">محمد البرديسي</div>
 <p class="role">CEO · General Manager · Commercial Director<br>Egypt, the GCC and the USA</p>
 <div class="stats">
-<div><strong>28 yrs</strong><span>leadership</span></div>
-<div><strong>~200</strong><span>employees led today</span></div>
-<div><strong>35–40%</strong><span>revenue growth, ElHelow Style</span></div>
+<div><strong>28</strong><span>years of leadership</span></div>
+<div><strong>200+</strong><span>team led</span></div>
+<div><strong>35</strong><span>luxury boutiques</span></div>
+<div><strong>35–40%</strong><span>revenue growth</span></div>
 </div>
 <div class="btns"><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#media">Press &amp; TV</a></div>
 </div>
-<svg viewBox="0 0 600 380" role="img" aria-label="Skyline drawing linking Cairo, Dubai and Los Angeles">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1f3"/><stop offset="1" stop-color="#b9c2c9"/></linearGradient></defs>
-<rect width="600" height="380" fill="url(#sky)"/>
-<circle cx="470" cy="80" r="34" fill="#fff" opacity=".8"/>
-<!-- far haze -->
-<path d="M0 300 Q150 270 300 290 T600 280 V380 H0Z" fill="#c7cfd5"/>
-<!-- Cairo: pyramids and tower -->
-<path d="M20 320 L85 238 L150 320Z" fill="#8a949c"/><path d="M85 238 L150 320 H105Z" fill="#6c757d"/>
-<path d="M120 320 L165 262 L210 320Z" fill="#9aa3aa"/><path d="M165 262 L210 320 H180Z" fill="#7b848c"/>
-<rect x="196" y="190" width="10" height="130" fill="#2d3339"/><path d="M190 190 Q201 170 212 190Z" fill="#2d3339"/>
-<!-- Dubai: tower cluster -->
-<path d="M300 320 V150 L306 60 L312 150 V320Z" fill="#111416"/><path d="M306 60 L312 150 V320 H306Z" fill="#2d3339"/>
-<rect x="268" y="220" width="22" height="100" fill="#3a4148"/><rect x="322" y="200" width="26" height="120" fill="#3a4148"/>
-<path d="M356 320 V236 Q372 214 388 236 V320Z" fill="#4b535a"/>
-<rect x="236" y="250" width="24" height="70" fill="#59626a"/>
-<!-- Los Angeles: palms and low skyline -->
-<rect x="440" y="250" width="34" height="70" fill="#59626a"/><rect x="478" y="230" width="28" height="90" fill="#4b535a"/><rect x="510" y="262" width="40" height="58" fill="#6c757d"/>
-<path d="M425 320 Q428 260 420 215" stroke="#111416" stroke-width="5" fill="none"/>
-<path d="M420 215 q-24 -4 -36 10 M420 215 q20 -14 36 -4 M420 215 q-8 -20 -26 -22 M420 215 q10 -22 28 -22" stroke="#111416" stroke-width="4" fill="none" stroke-linecap="round"/>
-<path d="M570 320 Q572 270 566 236" stroke="#111416" stroke-width="5" fill="none"/>
-<path d="M566 236 q-22 -2 -32 10 M566 236 q18 -12 32 -2 M566 236 q-6 -18 -22 -20" stroke="#111416" stroke-width="4" fill="none" stroke-linecap="round"/>
-<!-- ground and route -->
-<rect y="320" width="600" height="60" fill="#111416"/>
-<path d="M110 345 H306 H500" stroke="#e8251a" stroke-width="3" stroke-dasharray="8 7"/>
-<circle cx="110" cy="345" r="7" fill="#e8251a"/><circle cx="306" cy="345" r="7" fill="#e8251a"/><circle cx="500" cy="345" r="7" fill="#e8251a"/>
-<g fill="#fff" font-family="Inter Tight,Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle"><text x="110" y="372">Cairo</text><text x="306" y="372">Dubai</text><text x="500" y="372">Los Angeles</text></g>
+<div class="art">
+<svg viewBox="0 0 400 400" aria-hidden="true">
+<g id="tiles"></g>
 </svg>
+<div class="ph"><img src="media/portrait.jpg" alt="Mohamed M. El-Bardisy"></div>
+</div>
 </div>
 </header>
 
 <section class="band" id="about"><div class="wrap about">
 <div>
-<h2>Builder, grower, turnaround leader</h2>
+<h2>Building and turning around businesses</h2>
+<div class="rule"></div>
 <p class="lead">CEO and General Manager who builds, grows and turns around businesses across Egypt, the GCC and the USA. U.S. citizen with an MBA from California and 28 years of leadership in sales, marketing, general management and business development.</p>
-<p>Today I lead ElHelow Style, an office furniture manufacturer with six retail branches, a factory and about 200 employees, where a commercial turnaround lifted revenue 35–40% within months. Before that I spent seven years in Dubai leading global marketing and expansion for a Swiss luxury watch retailer, and directed marketing for A.R. Group (Awlad Ragab), one of Egypt's major retail chains.</p>
+<p>Today I lead ElHelow Style, an office furniture manufacturer with six retail branches, a factory and about 200 employees, where a commercial turnaround lifted revenue 35–40% within months. Before that I spent seven years in Dubai leading global marketing and expansion for Jovial Montres, a Swiss luxury watch retailer, and directed marketing for A.R. Group (Awlad Ragab), one of Egypt's major retail chains.</p>
 <p>Open to CEO, General Manager and Commercial Director roles in the UAE, Saudi Arabia, Qatar and Egypt.</p>
 </div>
-<div>
-<h3 style="margin-bottom:14px">Languages</h3>
-<div class="chips" style="margin-bottom:28px"><span>Arabic, native</span><span>English, fluent</span></div>
-<h3 style="margin-bottom:14px">Education</h3>
-<p><b>MBA, Finance &amp; Marketing</b><br>University of La Verne, California, USA, 2004</p>
-</div>
+<aside class="side">
+<h3>Sectors</h3>
+<div class="chips"><span>Retail</span><span>Luxury</span><span>FMCG</span><span>Manufacturing</span><span>Real estate</span><span>Digital media</span></div>
+<h3>Languages</h3>
+<div class="chips"><span>Arabic, native</span><span>English, fluent</span></div>
+<h3>Education</h3>
+<p style="margin:0"><b>MBA, Finance &amp; Marketing</b><br>University of La Verne, California, USA, 2004</p>
+</aside>
 </div></section>
 
-<section class="band dark" id="career"><div class="wrap">
+<section class="band career" id="career"><div class="wrap">
 <h2>Career</h2>
+<div class="rule"></div>
+<p class="sub">Three regions, one pattern: enter the market, build the team, grow the numbers.</p>
 <div class="geo" id="geo"></div>
-<div class="tl" id="jobs"></div>
+<div id="jobs"></div>
 </div></section>
 
 <section class="band" id="media"><div class="wrap">
 <h2>In the media</h2>
-<p class="lead" style="margin-bottom:32px">Television interviews and press coverage on retail growth, marketing and Egypt's export sector.</p>
+<div class="rule"></div>
+<p class="sub">Television interviews and press coverage on retail growth, fighting price rises and Egypt's export sector. Tap a page to read it in full.</p>
 <div class="media" id="press"></div>
 </div></section>
 
-<section class="band" id="expertise" style="background:var(--panel)"><div class="wrap">
+<section class="band" id="expertise" style="background:var(--soft)"><div class="wrap">
 <h2>What I bring</h2>
-<div class="grid3" id="skills"></div>
+<div class="rule"></div>
+<div class="skills" id="skills"></div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap">
-<div><h2 style="margin-bottom:12px">Let's talk</h2><p style="margin:0">Based in Cairo, open to the GCC.</p></div>
-<div><p style="margin:0 0 6px">Phone (Egypt): <a href="tel:+201223501415">+20 122 350 1415</a></p>
-<p style="margin:0 0 6px">Phone (USA): <a href="tel:+16263999627">+1 626 399 9627</a></p>
-<p style="margin:0 0 6px">Email: <a href="mailto:el-bardisy@hotmail.com">el-bardisy@hotmail.com</a></p>
-<p style="margin:0">LinkedIn: <a href="https://www.linkedin.com/in/el-bardisy/">linkedin.com/in/el-bardisy</a></p></div>
+<div><h2>Let's talk</h2><div class="rule"></div><p style="margin:0;color:#cfdde6">Based in Cairo, open to the GCC.</p></div>
+<dl>
+<dt>Phone</dt><dd><a href="tel:+201223501415">+20 122 350 1415</a></dd>
+<dt>USA</dt><dd><a href="tel:+16263999627">+1 626 399 9627</a></dd>
+<dt>Email</dt><dd><a href="mailto:el-bardisy@hotmail.com">el-bardisy@hotmail.com</a></dd>
+<dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/el-bardisy/">linkedin.com/in/el-bardisy</a></dd>
+</dl>
 </div></section>
 
-<footer>© Mohamed M. El-Bardisy</footer>
+<footer><span>© Mohamed M. El-Bardisy</span><span>Cairo · Dubai · Los Angeles</span></footer>
+
+<dialog id="viewer"><form method="dialog"><button>Close</button></form><img id="vimg" alt=""><p id="vcap"></p></dialog>
 
 <script>
 {
+const C=['#f09a7b','#6cc5c8','#ffffff','#1d4a63','#0b2a3b'];
+let t='',s=0;
+for(let r=0;r<5;r++)for(let c=0;c<5;c++){
+ const x=c*80,y=r*80,k=(r*7+c*3)%5,o=(r+c)%4;
+ const p=[`${x},${y} ${x+80},${y} ${x},${y+80}`,`${x+80},${y} ${x+80},${y+80} ${x},${y+80}`,`${x},${y} ${x+80},${y+80} ${x},${y+80}`,`${x},${y} ${x+80},${y} ${x+80},${y+80}`][o];
+ t+=`<rect x="${x}" y="${y}" width="80" height="80" fill="${C[(k+2)%5===2?3:(k+2)%5]}" opacity=".55"/><polygon points="${p}" fill="${C[k]}"/>`;
+}
+document.getElementById('tiles').innerHTML=t;
+
 const jobs=[
 ["May 2026 – present","Chief Executive Officer","ElHelow Style, office furniture and workspace solutions, Cairo",["Full P&L for 6 retail branches, a manufacturing plant and about 200 employees.","Lifted total revenue 35–40% through a new sales strategy, performance management and sales training.","Re-established the B2B Projects department, winning corporate and government workspace contracts.","Led a company-wide rebrand and rebuilt the marketing function."]],
 ["2026 – present","Founder & CEO","Pioneer Path Ventures (PPV Medical Courier), USA",["Founded a U.S. healthcare logistics company serving laboratories, pharmacies and clinics."]],
@@ -175,23 +207,29 @@ const jobs=[
 ["2002 – 2007","Sales & Marketing Manager","Ford Motor Company, El Monte Ford, Los Angeles",["Promoted after ranking first of 25 sales representatives; generated about 19% of dealership sales."]],
 ["1997 – 2002","Sales & Marketing Manager","Sheraton Imperial Hotel, Raleigh-Durham, USA",["Drove hospitality revenue, conference sales and promotions for major corporate accounts."]]
 ];
-document.getElementById('jobs').innerHTML=jobs.map(([y,t,c,b])=>`<div class="job"><div class="yr">${y}</div><div><h3>${t}</h3><div class="co">${c}</div><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+document.getElementById('jobs').innerHTML=jobs.map(([y,ti,c,b])=>`<div class="job"><div class="yr">${y}</div><div><h3>${ti}</h3><div class="co">${c}</div><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
 
-const geo=[["Egypt","CEO, group director, consulting",45],["GCC","7 years in Dubai, Saudi consulting",30],["USA","Ford, Sheraton, two companies founded",25]];
-document.getElementById('geo').innerHTML=geo.map(([r,d,w])=>`<div><b>${r}</b><span class="mute">${d}</span><div class="bar"><i style="width:${w*2}%"></i></div></div>`).join('');
+const geo=[["Egypt","CEO, group marketing director, consulting",90],["GCC","7 years in Dubai, consulting in Saudi Arabia",60],["USA","Ford, Sheraton, two companies founded",50]];
+document.getElementById('geo').innerHTML=geo.map(([r,d,w])=>`<div><b>${r}</b><span>${d}</span><div class="bar"><i style="width:${w}%"></i></div></div>`).join('');
 
-const LI="https://www.linkedin.com/in/el-bardisy/";
+const LI="https://www.linkedin.com/in/el-bardisy/details/featured/";
 const press=[
-["Alhurra TV","#7a1d1a","Television interview","Interview with Mohamed El-Bardisy, Director of Marketing at Awlad Ragab Group, on the group's growth.","https://www.youtube.com/watch?v=nk9Ja5gu810","Watch on YouTube"],
-["LTC TV","#2d3339","Television, live","Live channel interview.","",""],
-["Al Ahram","#0f3d64","Newspaper article","Al Ahram news article on A.R. Group's growth.","",""],
-["The Economist","#b0120b","Interview article","The Economist article and interview.","",""],
-["Al Youm7","#8c1c13","News coverage, 2016","Export council heads welcome new government decisions; pictured in the coverage.","https://www.youm7.com/story/2016/11/12/-/2964671","Read on Youm7"]
+{src:"Alhurra TV",kind:"Television interview",d:"Interview as Director of Marketing at Awlad Ragab Group on the group's growth.",url:"https://www.youtube.com/watch?v=nk9Ja5gu810",cta:"Watch on YouTube"},
+{src:"LTC TV",kind:"Live television interview",d:"The role of retail chains in fighting price rises and keeping prices in check.",img:"media/ltc-tv.jpg"},
+{src:"Al Ahram",kind:"Newspaper article",d:"Awlad Ragab's expansion, with comments from the group's marketing director.",img:"media/al-ahram.jpg"},
+{src:"The Economist",kind:"Interview",d:"On fighting high prices and covering every governorate in Egypt.",img:"media/economist-1.jpg"},
+{src:"The Economist",kind:"Interview, part two",d:"70 hypermarket and supermarket branches and more than 5,700 employees.",img:"media/economist-2.jpg"},
+{src:"Al Youm7",kind:"News coverage, November 2016",d:"Heads of Egypt's export councils welcome new government decisions.",url:"https://www.youm7.com/story/2016/11/12/-/2964671",cta:"Read on Youm7"}
 ];
-document.getElementById('press').innerHTML=press.map(([n,c,k,d,u,l])=>`<div class="m"><div class="thumb" style="background:${c}">${n}</div><div class="body"><div class="kind">${k}</div><div>${d}</div>${u?`<a href="${u}">${l} →</a>`:`<a href="${LI}">See on LinkedIn →</a>`}</div></div>`).join('');
+const tri='<svg viewBox="0 0 150 150" aria-hidden="true"><polygon points="0,0 75,0 0,75" fill="#f09a7b"/><polygon points="75,0 150,0 150,75" fill="#6cc5c8"/><polygon points="75,75 150,75 75,150" fill="#ffffff" opacity=".9"/><polygon points="150,75 150,150 75,150" fill="#1d4a63"/></svg>';
+document.getElementById('press').innerHTML=press.map((p,i)=>`<article class="m">${p.img?`<button class="thumb" data-i="${i}" aria-label="Open ${p.src} page"><img src="${p.img}" alt="${p.src} coverage" loading="lazy"></button>`:`<div class="tile">${tri}<b>${p.src}</b></div>`}<div class="body"><div class="kind">${p.kind}</div><div class="src">${p.src}</div><div>${p.d}</div>${p.url?`<a href="${p.url}" target="_blank" rel="noopener">${p.cta} →</a>`:`<a href="${LI}" target="_blank" rel="noopener">View on LinkedIn →</a>`}</div></article>`).join('');
+
+const dlg=document.getElementById('viewer'),vi=document.getElementById('vimg'),vc=document.getElementById('vcap');
+document.getElementById('press').addEventListener('click',e=>{const b=e.target.closest('button.thumb');if(!b)return;const p=press[b.dataset.i];vi.src=p.img;vi.alt=p.src+' coverage';vc.textContent=p.src+' · '+p.kind;dlg.showModal()});
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 
 const skills=[["General management","P&L ownership, turnarounds and restructuring, budgeting and ROI."],["Commercial leadership","Sales strategy, B2B and government projects, sales team development."],["Market entry","New markets across the GCC, Egypt and the USA; joint ventures and partnerships."],["Retail and manufacturing","Multi-branch retail (200+ staff), manufacturing and supply chain oversight."],["Brands","Luxury and FMCG brand transformation, omnichannel and e-commerce growth."],["People","Building high-performing teams and leading recruitment across departments."]];
-document.getElementById('skills').innerHTML=skills.map(([h,p])=>`<div><h3 style="margin-bottom:8px">${h}</h3><p>${p}</p></div>`).join('');
+document.getElementById('skills').innerHTML=skills.map(([h,p])=>`<div><i></i><h3>${h}</h3><p>${p}</p></div>`).join('');
 }
 </script>
 </body>
