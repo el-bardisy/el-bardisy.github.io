@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed M. El-Bardisy</title>
+<meta name="claude:search" content="A personal executive website for a CEO and general manager, with a career timeline, media interviews and press, expertise, education and contact details. Steel grey and black poster style with a drawn skyline of three regions. Also known as a personal brand site, online CV or executive portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#d5dbe0,#22272c);--ink:light-dark(#111416,#eef1f3);--mute:light-dark(#4a535b,#a9b2ba);--line:light-dark(#b9c2c9,#343b42);--red:#e8251a;--card:light-dark(#ffffff,#1c2024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.4vw,56px);font-weight:700}
+h2{font-size:clamp(30px,3.6vw,42px);font-weight:600;margin-bottom:28px}
+h3{font-size:19px;font-weight:600}
+a{color:inherit}
+p{margin:0 0 14px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:#111416;color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:0 max(5vw,16px);min-height:60px;max-width:none}
+nav b{font-family:"Inter Tight";font-size:18px;margin-inline-end:auto;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:12px 10px;font-size:15px;color:#d5dbe0}
+nav .links a:hover,nav .links a:focus-visible{color:#fff;outline:2px solid var(--red);outline-offset:-6px}
+.hero{background:var(--panel);padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:32px;padding:clamp(36px,5vw,72px) max(5vw,16px) 0}
+.hero .role{font-size:clamp(17px,1.8vw,20px);color:var(--mute);margin:18px 0 22px;font-weight:500}
+.hero .ar{font-family:"Inter Tight";font-size:22px;color:var(--mute);margin-top:8px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin:8px 0 28px}
+.stats div{border-inline-start:3px solid var(--red);padding-inline-start:12px}
+.stats strong{display:block;font-family:"Inter Tight";font-size:32px;line-height:1.1}
+.stats span{font-size:14px;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(36px,5vw,72px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:#111416;color:#fff;text-decoration:none;font-weight:600;border-radius:4px}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.hero svg{width:100%;height:auto;display:block;align-self:end}
+.lead{font-size:clamp(18px,1.9vw,21px);max-width:62ch}
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--panel);padding:8px 12px;border-radius:3px;font-size:15px}
+.dark{background:#111416;color:#eef1f3}
+.dark .mute{color:#a9b2ba}
+.tl{display:grid;gap:0}
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid #343b42}
+.job .yr{font-family:"Inter Tight";font-weight:600;color:#ff6b61}
+.job .co{color:#a9b2ba;margin:4px 0 10px}
+.job ul{margin:0;padding-inline-start:18px}
+.job li{margin-bottom:6px}
+.geo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-bottom:36px}
+.geo div{background:#22272c;padding:16px}
+.geo b{display:block;font-family:"Inter Tight";font-size:26px}
+.geo .bar{height:6px;background:#343b42;margin-top:10px}
+.geo .bar i{display:block;height:100%;background:var(--red)}
+.media{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.m .thumb{height:130px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-family:"Inter Tight";font-weight:700;font-size:24px}
+.m .body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.m .kind{font-size:14px;color:var(--mute)}
+.m a{margin-top:auto;font-weight:600;text-decoration:none;color:var(--red);padding:8px 0}
+.m a:focus-visible{outline:2px solid var(--red)}
+.m .soon{margin-top:auto;font-size:14px;color:var(--mute)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.grid3 > div{border-top:3px solid var(--ink);padding-top:14px}
+.contact{background:var(--red);color:#fff}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:end;justify-content:space-between}
+.contact a{color:#fff;font-weight:600}
+footer{background:#111416;color:#a9b2ba;font-size:14px;padding:20px max(5vw,16px)}
+@media(max-width:860px){.hero .wrap,.about{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:6px}.geo{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>M. El-Bardisy</b><div class="links"><a href="#about">About</a><a href="#career">Career</a><a href="#media">Media</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero">
+<div class="wrap">
+<div>
+<h1>Mohamed M. El-Bardisy, MBA</h1>
+<div class="ar" lang="ar" dir="rtl">محمد البرديسي</div>
+<p class="role">CEO · General Manager · Commercial Director<br>Egypt, the GCC and the USA</p>
+<div class="stats">
+<div><strong>28 yrs</strong><span>leadership</span></div>
+<div><strong>~200</strong><span>employees led today</span></div>
+<div><strong>35–40%</strong><span>revenue growth, ElHelow Style</span></div>
+</div>
+<div class="btns"><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#media">Press &amp; TV</a></div>
+</div>
+<svg viewBox="0 0 600 380" role="img" aria-label="Skyline drawing linking Cairo, Dubai and Los Angeles">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1f3"/><stop offset="1" stop-color="#b9c2c9"/></linearGradient></defs>
+<rect width="600" height="380" fill="url(#sky)"/>
+<circle cx="470" cy="80" r="34" fill="#fff" opacity=".8"/>
+<!-- far haze -->
+<path d="M0 300 Q150 270 300 290 T600 280 V380 H0Z" fill="#c7cfd5"/>
+<!-- Cairo: pyramids and tower -->
+<path d="M20 320 L85 238 L150 320Z" fill="#8a949c"/><path d="M85 238 L150 320 H105Z" fill="#6c757d"/>
+<path d="M120 320 L165 262 L210 320Z" fill="#9aa3aa"/><path d="M165 262 L210 320 H180Z" fill="#7b848c"/>
+<rect x="196" y="190" width="10" height="130" fill="#2d3339"/><path d="M190 190 Q201 170 212 190Z" fill="#2d3339"/>
+<!-- Dubai: tower cluster -->
+<path d="M300 320 V150 L306 60 L312 150 V320Z" fill="#111416"/><path d="M306 60 L312 150 V320 H306Z" fill="#2d3339"/>
+<rect x="268" y="220" width="22" height="100" fill="#3a4148"/><rect x="322" y="200" width="26" height="120" fill="#3a4148"/>
+<path d="M356 320 V236 Q372 214 388 236 V320Z" fill="#4b535a"/>
+<rect x="236" y="250" width="24" height="70" fill="#59626a"/>
+<!-- Los Angeles: palms and low skyline -->
+<rect x="440" y="250" width="34" height="70" fill="#59626a"/><rect x="478" y="230" width="28" height="90" fill="#4b535a"/><rect x="510" y="262" width="40" height="58" fill="#6c757d"/>
+<path d="M425 320 Q428 260 420 215" stroke="#111416" stroke-width="5" fill="none"/>
+<path d="M420 215 q-24 -4 -36 10 M420 215 q20 -14 36 -4 M420 215 q-8 -20 -26 -22 M420 215 q10 -22 28 -22" stroke="#111416" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M570 320 Q572 270 566 236" stroke="#111416" stroke-width="5" fill="none"/>
+<path d="M566 236 q-22 -2 -32 10 M566 236 q18 -12 32 -2 M566 236 q-6 -18 -22 -20" stroke="#111416" stroke-width="4" fill="none" stroke-linecap="round"/>
+<!-- ground and route -->
+<rect y="320" width="600" height="60" fill="#111416"/>
+<path d="M110 345 H306 H500" stroke="#e8251a" stroke-width="3" stroke-dasharray="8 7"/>
+<circle cx="110" cy="345" r="7" fill="#e8251a"/><circle cx="306" cy="345" r="7" fill="#e8251a"/><circle cx="500" cy="345" r="7" fill="#e8251a"/>
+<g fill="#fff" font-family="Inter Tight,Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle"><text x="110" y="372">Cairo</text><text x="306" y="372">Dubai</text><text x="500" y="372">Los Angeles</text></g>
+</svg>
+</div>
+</header>
+
+<section class="band" id="about"><div class="wrap about">
+<div>
+<h2>Builder, grower, turnaround leader</h2>
+<p class="lead">CEO and General Manager who builds, grows and turns around businesses across Egypt, the GCC and the USA. U.S. citizen with an MBA from California and 28 years of leadership in sales, marketing, general management and business development.</p>
+<p>Today I lead ElHelow Style, an office furniture manufacturer with six retail branches, a factory and about 200 employees, where a commercial turnaround lifted revenue 35–40% within months. Before that I spent seven years in Dubai leading global marketing and expansion for a Swiss luxury watch retailer, and directed marketing for A.R. Group (Awlad Ragab), one of Egypt's major retail chains.</p>
+<p>Open to CEO, General Manager and Commercial Director roles in the UAE, Saudi Arabia, Qatar and Egypt.</p>
+</div>
+<div>
+<h3 style="margin-bottom:14px">Languages</h3>
+<div class="chips" style="margin-bottom:28px"><span>Arabic, native</span><span>English, fluent</span></div>
+<h3 style="margin-bottom:14px">Education</h3>
+<p><b>MBA, Finance &amp; Marketing</b><br>University of La Verne, California, USA, 2004</p>
+</div>
+</div></section>
+
+<section class="band dark" id="career"><div class="wrap">
+<h2>Career</h2>
+<div class="geo" id="geo"></div>
+<div class="tl" id="jobs"></div>
+</div></section>
+
+<section class="band" id="media"><div class="wrap">
+<h2>In the media</h2>
+<p class="lead" style="margin-bottom:32px">Television interviews and press coverage on retail growth, marketing and Egypt's export sector.</p>
+<div class="media" id="press"></div>
+</div></section>
+
+<section class="band" id="expertise" style="background:var(--panel)"><div class="wrap">
+<h2>What I bring</h2>
+<div class="grid3" id="skills"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+<div><h2 style="margin-bottom:12px">Let's talk</h2><p style="margin:0">Based in Cairo, open to the GCC.</p></div>
+<div><p style="margin:0 0 6px">Phone (Egypt): <a href="tel:+201223501415">+20 122 350 1415</a></p>
+<p style="margin:0 0 6px">Phone (USA): <a href="tel:+16263999627">+1 626 399 9627</a></p>
+<p style="margin:0 0 6px">Email: <a href="mailto:el-bardisy@hotmail.com">el-bardisy@hotmail.com</a></p>
+<p style="margin:0">LinkedIn: <a href="https://www.linkedin.com/in/el-bardisy/">linkedin.com/in/el-bardisy</a></p></div>
+</div></section>
+
+<footer>© Mohamed M. El-Bardisy</footer>
+
+<script>
+{
+const jobs=[
+["May 2026 – present","Chief Executive Officer","ElHelow Style, office furniture and workspace solutions, Cairo",["Full P&L for 6 retail branches, a manufacturing plant and about 200 employees.","Lifted total revenue 35–40% through a new sales strategy, performance management and sales training.","Re-established the B2B Projects department, winning corporate and government workspace contracts.","Led a company-wide rebrand and rebuilt the marketing function."]],
+["2026 – present","Founder & CEO","Pioneer Path Ventures (PPV Medical Courier), USA",["Founded a U.S. healthcare logistics company serving laboratories, pharmacies and clinics."]],
+["2017 – present","Founder & CEO","Digital Idea (DigiDea) Media Agency",["Digital marketing agency serving North American and MENA clients with a team of up to 19 specialists."]],
+["2015 – 2017","Group Marketing Director","A.R. Group (Awlad Ragab), retail, FMCG and real estate, Cairo",["Led marketing and operational teams of 55 across a nationwide supermarket and retail chain.","Managed an annual marketing budget above EGP 25 million."]],
+["2008 – 2015","Director of Global Marketing & Business Development","Jovial Montres, Swiss luxury watches, Dubai",["Led international expansion and marketing for 35+ boutiques and GCC distributors with a $1.5M budget.","Delivered a full brand transformation, luxury repositioning and e-commerce integration."]],
+["2010 – 2024","Strategic consulting","Marketing and commercial strategy",["Zord, Saudi Arabia (2024); Elsewedy Electric, Egypt (2018); Aqua Delta, Egypt (2010)."]],
+["2002 – 2007","Sales & Marketing Manager","Ford Motor Company, El Monte Ford, Los Angeles",["Promoted after ranking first of 25 sales representatives; generated about 19% of dealership sales."]],
+["1997 – 2002","Sales & Marketing Manager","Sheraton Imperial Hotel, Raleigh-Durham, USA",["Drove hospitality revenue, conference sales and promotions for major corporate accounts."]]
+];
+document.getElementById('jobs').innerHTML=jobs.map(([y,t,c,b])=>`<div class="job"><div class="yr">${y}</div><div><h3>${t}</h3><div class="co">${c}</div><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+
+const geo=[["Egypt","CEO, group director, consulting",45],["GCC","7 years in Dubai, Saudi consulting",30],["USA","Ford, Sheraton, two companies founded",25]];
+document.getElementById('geo').innerHTML=geo.map(([r,d,w])=>`<div><b>${r}</b><span class="mute">${d}</span><div class="bar"><i style="width:${w*2}%"></i></div></div>`).join('');
+
+const LI="https://www.linkedin.com/in/el-bardisy/";
+const press=[
+["Alhurra TV","#7a1d1a","Television interview","Interview with Mohamed El-Bardisy, Director of Marketing at Awlad Ragab Group, on the group's growth.","https://www.youtube.com/watch?v=nk9Ja5gu810","Watch on YouTube"],
+["LTC TV","#2d3339","Television, live","Live channel interview.","",""],
+["Al Ahram","#0f3d64","Newspaper article","Al Ahram news article on A.R. Group's growth.","",""],
+["The Economist","#b0120b","Interview article","The Economist article and interview.","",""],
+["Al Youm7","#8c1c13","News coverage, 2016","Export council heads welcome new government decisions; pictured in the coverage.","https://www.youm7.com/story/2016/11/12/-/2964671","Read on Youm7"]
+];
+document.getElementById('press').innerHTML=press.map(([n,c,k,d,u,l])=>`<div class="m"><div class="thumb" style="background:${c}">${n}</div><div class="body"><div class="kind">${k}</div><div>${d}</div>${u?`<a href="${u}">${l} →</a>`:`<a href="${LI}">See on LinkedIn →</a>`}</div></div>`).join('');
+
+const skills=[["General management","P&L ownership, turnarounds and restructuring, budgeting and ROI."],["Commercial leadership","Sales strategy, B2B and government projects, sales team development."],["Market entry","New markets across the GCC, Egypt and the USA; joint ventures and partnerships."],["Retail and manufacturing","Multi-branch retail (200+ staff), manufacturing and supply chain oversight."],["Brands","Luxury and FMCG brand transformation, omnichannel and e-commerce growth."],["People","Building high-performing teams and leading recruitment across departments."]];
+document.getElementById('skills').innerHTML=skills.map(([h,p])=>`<div><h3 style="margin-bottom:8px">${h}</h3><p>${p}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
