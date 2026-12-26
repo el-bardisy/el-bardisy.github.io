@@ -70,6 +70,12 @@ nav .links a:hover,nav .links a:focus-visible{color:#fff;outline:none;box-shadow
 .job ul{margin:0;padding-inline-start:18px}
 .job li{margin-bottom:6px}
 .job li::marker{color:var(--teal)}
+.cons{border-top:1px solid #24506a;padding-top:30px;margin-top:4px}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px}
+.cg div{background:var(--navy);padding:20px}
+.cg b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;color:var(--orange)}
+.cg ul{margin:8px 0 0;padding-inline-start:18px}
+.cg li::marker{color:var(--teal)}
 .media{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px}
 .m{background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column}
 .m button.thumb{all:unset;cursor:zoom-in;display:block;height:210px;overflow:hidden;background:var(--navy);position:relative}
@@ -118,8 +124,8 @@ dialog p{color:#fff;background:var(--deep);margin:0;padding:12px 16px;font-size:
 <p class="role">CEO · General Manager · Commercial Director<br>Egypt, the GCC and the USA</p>
 <div class="stats">
 <div><strong>28</strong><span>years of leadership</span></div>
-<div><strong>200+</strong><span>team led</span></div>
-<div><strong>35</strong><span>luxury boutiques</span></div>
+<div><strong>~200</strong><span>employees led as CEO</span></div>
+<div><strong>35+</strong><span>luxury retail locations</span></div>
 <div><strong>35–40%</strong><span>revenue growth</span></div>
 </div>
 <div class="btns"><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#media">Press &amp; TV</a></div>
@@ -138,14 +144,14 @@ dialog p{color:#fff;background:var(--deep);margin:0;padding:12px 16px;font-size:
 <h2>Building and turning around businesses</h2>
 <div class="rule"></div>
 <p class="lead">CEO and General Manager who builds, grows and turns around businesses across Egypt, the GCC and the USA. U.S. citizen with an MBA from California and 28 years of leadership in sales, marketing, general management and business development.</p>
-<p>Today I lead ElHelow Style, an office furniture manufacturer with six retail branches, a factory and about 200 employees, where a commercial turnaround lifted revenue 35–40% within months. Before that I spent seven years in Dubai leading global marketing and expansion for Jovial Montres, a Swiss luxury watch retailer, and directed marketing for A.R. Group (Awlad Ragab), one of Egypt's major retail chains.</p>
+<p>Today I lead ElHelow Style, an office furniture manufacturer with six retail branches, a factory and about 200 employees, where a commercial turnaround lifted revenue 35–40% within months. Before that I spent seven years in Dubai leading global marketing and expansion for Jovial Montres, a Swiss luxury watch business with about $70 million in annual sales, then directed marketing for A.R. Group (Awlad Ragab) across about 75 retail branches while serving as Vice President of its Boulevard Mall.</p>
 <p>Open to CEO, General Manager and Commercial Director roles in the UAE, Saudi Arabia, Qatar and Egypt.</p>
 </div>
 <aside class="side">
 <h3>Sectors</h3>
 <div class="chips"><span>Retail</span><span>Luxury</span><span>FMCG</span><span>Manufacturing</span><span>Real estate</span><span>Digital media</span></div>
 <h3>Languages</h3>
-<div class="chips"><span>Arabic, native</span><span>English, fluent</span></div>
+<div class="chips"><span>Arabic, native</span><span>English, native</span></div>
 <h3>Education</h3>
 <p style="margin:0"><b>MBA, Finance &amp; Marketing</b><br>University of La Verne, California, USA, 2004</p>
 </aside>
@@ -157,6 +163,7 @@ dialog p{color:#fff;background:var(--deep);margin:0;padding:12px 16px;font-size:
 <p class="sub">Three regions, one pattern: enter the market, build the team, grow the numbers.</p>
 <div class="geo" id="geo"></div>
 <div id="jobs"></div>
+<div class="cons"><h3>Consulting services</h3><p class="sub" style="margin:6px 0 20px">Advised companies on marketing and business strategy.</p><div class="cg" id="cons"></div></div>
 </div></section>
 
 <section class="band" id="media"><div class="wrap">
@@ -173,7 +180,7 @@ dialog p{color:#fff;background:var(--deep);margin:0;padding:12px 16px;font-size:
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap">
-<div><h2>Let's talk</h2><div class="rule"></div><p style="margin:0;color:#cfdde6">Based in Cairo, open to the GCC.</p></div>
+<div><h2>Let's talk</h2><div class="rule"></div><p style="margin:0;color:#cfdde6">Open to leadership roles across the GCC and Egypt.</p></div>
 <dl>
 <dt>Phone</dt><dd><a href="tel:+201223501415">+20 122 350 1415</a></dd>
 <dt>USA</dt><dd><a href="tel:+16263999627">+1 626 399 9627</a></dd>
@@ -198,18 +205,20 @@ for(let r=0;r<5;r++)for(let c=0;c<5;c++){
 document.getElementById('tiles').innerHTML=t;
 
 const jobs=[
-["May 2026 – present","Chief Executive Officer","ElHelow Style, office furniture and workspace solutions, Cairo",["Full P&L for 6 retail branches, a manufacturing plant and about 200 employees.","Lifted total revenue 35–40% through a new sales strategy, performance management and sales training.","Re-established the B2B Projects department, winning corporate and government workspace contracts.","Led a company-wide rebrand and rebuilt the marketing function."]],
-["2026 – present","Founder & CEO","Pioneer Path Ventures (PPV Medical Courier), USA",["Founded a U.S. healthcare logistics company serving laboratories, pharmacies and clinics."]],
-["2017 – present","Founder & CEO","Digital Idea (DigiDea) Media Agency",["Digital marketing agency serving North American and MENA clients with a team of up to 19 specialists."]],
-["2015 – 2017","Group Marketing Director","A.R. Group (Awlad Ragab), retail, FMCG and real estate, Cairo",["Led marketing and operational teams of 55 across a nationwide supermarket and retail chain.","Managed an annual marketing budget above EGP 25 million."]],
-["2008 – 2015","Director of Global Marketing & Business Development","Jovial Montres, Swiss luxury watches, Dubai",["Led international expansion and marketing for 35+ boutiques and GCC distributors with a $1.5M budget.","Delivered a full brand transformation, luxury repositioning and e-commerce integration."]],
-["2010 – 2024","Strategic consulting","Marketing and commercial strategy",["Zord, Saudi Arabia (2024); Elsewedy Electric, Egypt (2018); Aqua Delta, Egypt (2010)."]],
-["2002 – 2007","Sales & Marketing Manager","Ford Motor Company, El Monte Ford, Los Angeles",["Promoted after ranking first of 25 sales representatives; generated about 19% of dealership sales."]],
-["1997 – 2002","Sales & Marketing Manager","Sheraton Imperial Hotel, Raleigh-Durham, USA",["Drove hospitality revenue, conference sales and promotions for major corporate accounts."]]
+["May 2026 – present","Chief Executive Officer","ElHelow Style, multi-branch retail, Cairo, Egypt",["Lead the full business with full P&L accountability: 6 retail branches, a manufacturing plant and about 200 employees.","Increased total revenue 35–40% through a new sales strategy, performance management and sales training.","Fully restructured the sales and marketing departments and set a new business strategy for the company.","Re-established the B2B Projects department, winning corporate and government workspace contracts.","Restructured functions and reporting lines across manufacturing and supply chain; led a company-wide rebrand and directed recruitment across major departments."]],
+["Mar 2026 – present","Founder & CEO","Pioneer Path Ventures (PPV), multi-sector business group, Raleigh, NC, USA",["Founded the company from scratch, setting its strategy, building every department and recruiting the team.","Lead the group's overall direction, with responsibility for strategy, sales and operations."]],
+["2017 – present","Founder & CEO (previously VP, Global Marketing)","Digital Idea (DigiDea), marketing and advertising, Raleigh, NC, USA",["Built the agency from scratch, structuring every department and recruiting a team of up to 19 specialists.","Direct the agency's strategy, finances and client partnerships across North America and the MENA region.","Hold final accountability for performance marketing results, measured by click-through rate, conversion and return on ad spend."]],
+["2015 – 2017","Group Marketing Director","A.R. Group (Awlad Ragab), retail and FMCG, Cairo, Egypt",["Held responsibility for about 75 retail branches nationwide, in a role that expanded from marketing to customer service, the call center and store decor.","Set the annual marketing strategy for the retail chain and managed an annual budget above $3 million.","Recruited and structured the marketing, customer service and call center teams, leading a team of 55.","Directed large-scale campaigns that grew brand equity and store traffic, selecting and managing the advertising and media agencies.","Negotiated joint promotions with FMCG suppliers and introduced customer service standards across all branches.","Represented the group in television and press interviews."]],
+["2015 – 2017","Vice President (concurrent role)","Boulevard Mall (A.R. Group), real estate, Cairo, Egypt",["Created the mall's brand identity and directed its launch campaign.","Established the mall's sales and marketing departments from scratch, then recruited, trained and led both teams.","Set the mall's pricing, payment plans and sales strategy, and managed the property brokers and advertising agencies.","Led off-plan sales, selling 85% of the space allocated for sale before construction began."]],
+["2008 – 2015","Director of Global Marketing & Business Development","Jovial Montres, luxury retail, Dubai, UAE",["Directed global marketing and international expansion for a business with about $70 million in annual sales worldwide, spanning 35+ luxury retail locations and GCC distributors.","Opened new markets through distributor agreements and represented the company at international watch and luxury trade fairs.","Built the marketing, sales and strategy functions from scratch, recruiting and leading the teams, managing the agencies and controlling a $1.5 million budget.","Launched the company's e-commerce channel from scratch and introduced its customer loyalty program.","Led a complete brand transformation, with an upgraded logo, redesigned branches and a luxury repositioning of the brand."]],
+["2002 – 2007","Sales & Marketing Manager","El Monte Ford, Los Angeles, CA, USA",["Promoted from sales representative after ranking first of 25 reps; generated about 19% of total dealership sales."]],
+["1997 – 2002","Sales & Marketing Manager","Sheraton Imperial Hotel, Raleigh-Durham, NC, USA",["Drove hospitality revenue, conference sales and promotional strategy for major corporate accounts."]]
 ];
+const cons=[["USA",["Pioneer GC, Raleigh, North Carolina","IAH, e-commerce business"]],["UAE",["Tango Real Estate, Dubai","Al Mamoura Agriculture, Dubai","MB Tech Advertising, Dubai"]],["Egypt",["Aqua Delta","Elsewedy Electric","Al Nas TV","Arab News Agency (ANA)"]],["Saudi Arabia",["Zord","Arab Open University"]]];
+document.getElementById('cons').innerHTML=cons.map(([c,l])=>`<div><b>${c}</b><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 document.getElementById('jobs').innerHTML=jobs.map(([y,ti,c,b])=>`<div class="job"><div class="yr">${y}</div><div><h3>${ti}</h3><div class="co">${c}</div><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
 
-const geo=[["Egypt","CEO, group marketing director, consulting",90],["GCC","7 years in Dubai, consulting in Saudi Arabia",60],["USA","Ford, Sheraton, two companies founded",50]];
+const geo=[["Egypt","CEO, group marketing director, mall VP, consulting",90],["GCC","7 years in Dubai, consulting in the UAE and Saudi Arabia",60],["USA","El Monte Ford, Sheraton, two companies founded",50]];
 document.getElementById('geo').innerHTML=geo.map(([r,d,w])=>`<div><b>${r}</b><span>${d}</span><div class="bar"><i style="width:${w}%"></i></div></div>`).join('');
 
 const LI="https://www.linkedin.com/in/el-bardisy/details/featured/";
